@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|c:\\0000-typsa.sharedlibexcelautocad\\typsa.sharedlibexcelautocad\\00-importfromexcel\\cls_00_readcoordfromexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|solutionrelative:00-importfromexcel\\cls_00_readcoordfromexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8F836313-B339-4DB6-8A55-AF61386871B4}|..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\TYPSA.SharedLibForms.csproj|c:\\0000-typsa.sharedlibforms\\typsa.sharedlibforms\\00-userforms\\cls_00_instaform_textbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|c:\\0000-typsa.sharedlibexcelautocad\\typsa.sharedlibexcelautocad\\00-importfromexcel\\cls_00_selectexcelfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|solutionrelative:00-importfromexcel\\cls_00_selectexcelfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8F836313-B339-4DB6-8A55-AF61386871B4}|..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\TYPSA.SharedLibForms.csproj|c:\\0000-typsa.sharedlibforms\\typsa.sharedlibforms\\00-userforms\\cls_00_instaform_combobox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|c:\\0000-typsa.sharedlibexcelautocad\\typsa.sharedlibexcelautocad\\00-importfromexcel\\cls_00_selectexceldirectory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|solutionrelative:00-importfromexcel\\cls_00_selectexceldirectory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8F836313-B339-4DB6-8A55-AF61386871B4}|..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\TYPSA.SharedLibForms.csproj|c:\\0000-typsa.sharedlibforms\\typsa.sharedlibforms\\00-userforms\\cls_00_instaform_checkedlistbox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-exporttoexcel\\cls_00_exportlayoutupdatereporttoexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2871F6CA-5B41-46FD-ACB5-421486273B5D}|TYPSA.SharedLibExcelAutocad.csproj|solutionrelative:00-exporttoexcel\\cls_00_exportlayoutupdatereporttoexcel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\InstanciarFormularios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,8 +26,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 8,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -55,41 +63,63 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "cls_00_ReadCoordFromExcel.cs",
-              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_ReadCoordFromExcel.cs",
-              "RelativeDocumentMoniker": "00-ImportFromExcel\\cls_00_ReadCoordFromExcel.cs",
-              "ToolTip": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_ReadCoordFromExcel.cs",
-              "RelativeToolTip": "00-ImportFromExcel\\cls_00_ReadCoordFromExcel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
+              "Title": "cls_00_InstaForm_TextBox.cs",
+              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_TextBox.cs",
+              "RelativeDocumentMoniker": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_TextBox.cs",
+              "ToolTip": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_TextBox.cs",
+              "RelativeToolTip": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_TextBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T13:57:18.815Z",
+              "WhenOpened": "2026-03-31T13:31:56.649Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "cls_00_SelectExcelFile.cs",
-              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_SelectExcelFile.cs",
-              "RelativeDocumentMoniker": "00-ImportFromExcel\\cls_00_SelectExcelFile.cs",
-              "ToolTip": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_SelectExcelFile.cs",
-              "RelativeToolTip": "00-ImportFromExcel\\cls_00_SelectExcelFile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Title": "cls_00_InstaForm_ComboBox.cs",
+              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_ComboBox.cs",
+              "RelativeDocumentMoniker": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_ComboBox.cs",
+              "ToolTip": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_ComboBox.cs",
+              "RelativeToolTip": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_ComboBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T13:56:36.51Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T13:31:52.781Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "cls_00_SelectExcelDirectory.cs",
-              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_SelectExcelDirectory.cs",
-              "RelativeDocumentMoniker": "00-ImportFromExcel\\cls_00_SelectExcelDirectory.cs",
-              "ToolTip": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ImportFromExcel\\cls_00_SelectExcelDirectory.cs",
-              "RelativeToolTip": "00-ImportFromExcel\\cls_00_SelectExcelDirectory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Title": "cls_00_InstaForm_CheckedListBox.cs",
+              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_CheckedListBox.cs",
+              "RelativeDocumentMoniker": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_CheckedListBox.cs",
+              "ToolTip": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_CheckedListBox.cs",
+              "RelativeToolTip": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\cls_00_InstaForm_CheckedListBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-09T13:51:50.785Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-31T13:31:48.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cls_00_ExportLayoutUpdateReportToExcel.cs",
+              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ExportToExcel\\cls_00_ExportLayoutUpdateReportToExcel.cs",
+              "RelativeDocumentMoniker": "00-ExportToExcel\\cls_00_ExportLayoutUpdateReportToExcel.cs",
+              "ToolTip": "C:\\0000-TYPSA.SharedLibExcelAutocad\\TYPSA.SharedLibExcelAutocad\\00-ExportToExcel\\cls_00_ExportLayoutUpdateReportToExcel.cs",
+              "RelativeToolTip": "00-ExportToExcel\\cls_00_ExportLayoutUpdateReportToExcel.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:31:44.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InstanciarFormularios.cs",
+              "DocumentMoniker": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\InstanciarFormularios.cs",
+              "RelativeDocumentMoniker": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\InstanciarFormularios.cs",
+              "ToolTip": "C:\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\InstanciarFormularios.cs",
+              "RelativeToolTip": "..\\..\\0000-TYPSA.SharedLibForms\\TYPSA.SharedLibForms\\00-UserForms\\InstanciarFormularios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:31:29.163Z"
             }
           ]
         },
@@ -136,16 +166,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 162,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
             }
           ]
         }
